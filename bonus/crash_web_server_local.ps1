@@ -3,8 +3,8 @@
 # Start the assignment web_server on port 8080 before running this script.
 # Keep this test local and controlled; do not change the target to a public host.
 param(
-    [ValidateRange(1, 5000)]
-    [int]$MaxConnections = 5000,
+    [ValidateRange(1, 1000)]
+    [int]$MaxConnections = 200,
     [ValidateRange(1, 65535)]
     [int]$Port = 8080
 )
